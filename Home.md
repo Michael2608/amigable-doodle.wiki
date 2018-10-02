@@ -1,9 +1,5 @@
-Welcome to the amigable-doodle wiki!
 <html>
 <head>
-<title>
-Historia de la tecnologia
-</title>
 </head>
 <body bgcolor="#F08080" >
 <bgsound SRC="musica.mp3" loop="1" volume="1%">
